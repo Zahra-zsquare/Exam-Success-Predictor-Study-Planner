@@ -26,7 +26,7 @@ This project is developed using **HTML, CSS, and JavaScript**.
 ## 🚀 **How to Run**
 - Download or clone the repository  
 - Open the project folder  
-- Run `index.html` in any web browser  
+- Run `2.html` in any web browser  
 
 ## 📚 **What I Learned**
 - Basics of web development  
